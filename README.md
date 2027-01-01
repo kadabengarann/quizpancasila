@@ -41,3 +41,7 @@ QuizPancasila is a Quiz WebApp designed to assess your knowledge of Indonesian C
 ## How to Play
 
 Simply answer the questions presented in the quiz. If you find yourself in need of assistance, there are four lifelines available during the game. Register or log in if you wish to tackle all the questions and have your progress recorded on the leaderboard. Otherwise, you can attempt up to 10 trial questions..
+
+## More
+
+[Read more about this project](https://ardhysatrio.com/project?id=quizpancasila) on [Ardhy Satrio's website](https://ardhysatrio.com).
